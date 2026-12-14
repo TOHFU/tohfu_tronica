@@ -105,6 +105,16 @@
     "url": "https://github.com/TOHFU/ux-huristic-research-skill"
   },
   {
+    "text": "エイブリズムという言葉が生まれてしまうアクセシビリティのマインドセットの課題と、本質的に求めるべきKPI課題",
+    "textEn": "The Challenges of the Accessibility Mindset That Led to the Coining of the Term “Ablism,” and the KPIs We Should Essentially Be Aiming For",
+    "url": "https://note.com/tohfu_tronica/n/n9f4a391e6673"
+  },
+  {
+    "text": "UXのユーザーリサーチで利用できる行動学・認知学の法則について",
+    "textEn": "Principles of Behavioral and Cognitive Science Applicable to User Research in UX",
+    "url": "https://note.com/tohfu_tronica/n/n033e28e3f37e"
+  },
+  {
     "text": "UXにおけるKPI指標の定義と、運用における「グッドハートの法則」による注意点",
     "textEn": "Defining UX KPIs and Key Considerations When Applying “Goodheart’s Law” in Practice",
     "url": "https://note.com/tohfu_tronica/n/n0a7d254804ae"
@@ -151,7 +161,7 @@
   },
   {
     "text": "AIに対しても「使いやすい」Webを目指す：/llms.txtとai.txtとJSON-LDの規格と使い分けについて",
-    "textEn": "Aiming for a \"User-Friendly\" Web Even for AI: Understanding the /llms.txt, ai.txt, and JSON-LD Standards and How to Use Them Appropriately",
+    "textEn": "Aiming for a \"User-Friendly\" Web Even for AI: Understanding the Standards and Proper Use of /llms.txt, ai.txt, and JSON-LD",
     "url": "https://note.com/tohfu_tronica/n/n999c892c7b7d"
   },
   {
@@ -241,7 +251,7 @@
   },
   {
     "text": "UX・画面設計に効果的な人間工学の法則を5つ紹介します",
-    "textEn": "Here are 5 ergonomic principles that are effective for UX and screen design",
+    "textEn": "Here are 5 principles of ergonomics that are effective for UX and screen design",
     "url": "https://note.com/tohfu_tronica/n/na249776787ad"
   },
   {
