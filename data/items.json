@@ -105,6 +105,11 @@
     "url": "https://github.com/TOHFU/ux-huristic-research-skill"
   },
   {
+    "text": "ユーザーリサーチの納得感を生み出す進め方：ステークホルダーを巻き込む方法",
+    "textEn": "How to Conduct User Research That Builds Trust: Involving Stakeholders",
+    "url": "https://note.com/tohfu_tronica/n/n096ea09d98e6"
+  },
+  {
     "text": "エイブリズムという言葉が生まれてしまうアクセシビリティのマインドセットの課題と、本質的に求めるべきKPI課題",
     "textEn": "The Challenges of the Accessibility Mindset That Led to the Coining of the Term “Ablism,” and the KPIs We Should Essentially Be Aiming For",
     "url": "https://note.com/tohfu_tronica/n/n9f4a391e6673"
@@ -126,7 +131,7 @@
   },
   {
     "text": "アメリカでのアクセシビリティ法規制の最新動向：訴訟要件の厳格化とAIへの適用について",
-    "textEn": "Latest Developments in U.S. Accessibility Laws and Regulations: Tighter Litigation Requirements and the Application of AI",
+    "textEn": "Latest Developments in U.S. Accessibility Laws and Regulations: Tighter Litigation Requirements and Their Application to AI",
     "url": "https://note.com/tohfu_tronica/n/ne09265229c8d"
   },
   {
@@ -161,7 +166,7 @@
   },
   {
     "text": "AIに対しても「使いやすい」Webを目指す：/llms.txtとai.txtとJSON-LDの規格と使い分けについて",
-    "textEn": "Aiming for a \"User-Friendly\" Web Even for AI: Understanding the Standards and Proper Use of /llms.txt, ai.txt, and JSON-LD",
+    "textEn": "Aiming for a \"User-Friendly\" Web Even for AI: Understanding the /llms.txt, ai.txt, and JSON-LD Standards and How to Use Them Appropriately",
     "url": "https://note.com/tohfu_tronica/n/n999c892c7b7d"
   },
   {
@@ -286,7 +291,7 @@
   },
   {
     "text": "ループエンジニアリングで人間中心設計プロセスを回す 実験その３：ヒューリスティック分析を自動化する",
-    "textEn": "Running a Human-Centered Design Process Using Loop Engineering: Experiment 3—Automating Heuristic Analysis",
+    "textEn": "Running a Human-Centered Design Process with Loop Engineering: Experiment 3—Automating Heuristic Analysis",
     "url": "https://note.com/tohfu_tronica/n/n3e25bd58a653"
   },
   {
@@ -376,7 +381,7 @@
   },
   {
     "text": "AI駆動開発で月に2個目のWEBアプリを作りました（青空文庫ビューアーBook Sky, Blue Blueをリリースしました）",
-    "textEn": "I Built My Second Web App This Month Using AI-Driven Development (Released the Aozora Bunko Viewer \"Book Sky\" and \"Blue Blue\")",
+    "textEn": "I Built My Second Web App This Month Using AI-Driven Development (I Released the Aozora Bunko Viewer \"Book Sky\" and \"Blue Blue\")",
     "url": "https://note.com/tohfu_tronica/n/n6fd43b9b6ae3"
   },
   {
